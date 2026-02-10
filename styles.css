@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+header {
+    margin-top: 44px;
+    margin-left: 76px;
+}
+
+.link {
+    font-size: 24px;
+    font-weight: 600;
+    color: #989D9C;
+    margin-right: 23px;
+    cursor: pointer;
+    line-height: 100%;
+}
+
+#button01 {
+    width: 130px;
+    height: 40px;
+    border-radius: 20px;
+    background-color: #665AE1;
+    cursor: pointer;
+    border: none;
+    font-size: 24px;
+    font-weight: 600;
+    color: #FFFFFF;
+    text-align: center;
+
+}
+
+img {
+    width: 568px;
+    height: 500px;
+    margin-left: 125px;
+    margin-top: 144px;
+    display: inline-block;
+}
+
+section {
+    display: inline-block;
+    margin-left: 86px;
+}
+
+h1 {
+    font-size: 100px;
+    font-weight: 900;
+    line-height: 100px;
+    color: #515151;
+}
+
+h2 {
+    font-size: 58px;
+    font-weight: 500;
+    line-height: 80px;
+    color: #515151;
+}
+
+P {
+    font-size: 24px;
+    font-weight: 400;
+    color: #848484;
+    width: 515px;
+    height: 87px;
+    line-height: 29px;
+    margin: 32px 0 65px 0;
+
+}
+
+#button02 {
+    width: 240px;
+    height: 65px;
+    border-radius: 20px;
+    background-color: #ADFF00;
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 100%;
+    cursor: pointer;
+    border: none;
+    color: #000000;
+}
+
+@media screen and (max-width: 863px) {
+
+    div {
+        display: block;
+        text-align: center;
+    }
+
+    header {
+        display: none;
+    }
+
+    P {
+        display: none;
+    }
+
+    img {
+        display: block;
+        width: 325px;
+        height: 290px;
+        margin-left:auto;
+        margin-right: auto;
+        margin-top: 70px;
+    }
+
+    section {
+        display: block;
+        margin: 38px 0 0 0;
+    }
+
+    h1 {
+        font-size: 55px;
+        line-height: 48px;
+
+    }
+
+    h2 {
+        font-size: 30px;
+        line-height: 67px;
+
+    }
+
+    button {
+        width: 204px;
+        height: 52px;
+        font-size: 23px;
+    }
+
+}
